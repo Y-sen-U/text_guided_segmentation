@@ -1,0 +1,73 @@
+# ===========================
+# Model Checkpoints & Weights
+# ===========================
+checkpoints/
+*.pth
+*.pt
+*.onnx
+*.pkl
+
+# ===========================
+# Dataset (Large Files)
+# ===========================
+data/
+# Keep data structure but ignore large image files
+# Uncomment below if you want to exclude entire data folder
+# *
+
+# ===========================
+# Training Logs & Outputs
+# ===========================
+logs/
+outputs/
+*.log
+
+# ===========================
+# Python Cache
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===========================
+# IDE & Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# Jupyter Notebook
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# Environment & Config
+# ===========================
+.env
+.venv
+env/
+venv/
+*.cfg
+
+# ===========================
+# TensorBoard
+# ===========================
+runs/
+tensorboard/
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Temporary Files
+# ===========================
+tmp/
+temp/
+*.tmp
